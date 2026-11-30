@@ -1,0 +1,99 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* Language Buttons */
+.language-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.language-buttons button {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.language-buttons button:hover {
+    background-color: #facc15;
+}
+
+/* Sections */
+section {
+    padding: 70px 8%;
+    min-height: 220px;
+}
+
+section h1,
+section h2 {
+    margin-bottom: 20px;
+    color: #172554;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+}
