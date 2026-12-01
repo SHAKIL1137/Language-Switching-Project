@@ -1,111 +1,144 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Language Switching Website</title>
-
+    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="My Portfolio">
+    <meta name="description" content="A professional bilingual portfolio app for desktop and mobile.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icon.svg">
+    <title>Personal Portfolio</title>
     <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
-    <!-- Header Section -->
-    <header>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="#home" aria-label="Go to home">
+                <span class="logo-mark">S</span>
+                <span data-i18n="brand">My Portfolio</span>
+            </a>
 
-        <div class="logo">
-            My Portfolio
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+                <a class="active" href="#home" data-i18n="navHome">Home</a>
+                <a href="#services" data-i18n="navServices">Services</a>
+                <a href="#work" data-i18n="navProjects">Projects</a>
+                <a href="#about" data-i18n="navAbout">About</a>
+                <a href="#contact" data-i18n="navContact">Contact</a>
+            </nav>
+
+            <div class="language-buttons" aria-label="Choose language">
+                <button id="englishBtn" type="button" lang="en">EN</button>
+                <button id="banglaBtn" type="button" lang="bn">BN</button>
+            </div>
+            <button class="install-button" id="installButton" type="button" hidden data-i18n="installApp">Install app</button>
         </div>
-
-        <!-- Navigation Menu -->
-        <nav>
-
-            <a href="#home" data-i18n="navHome">Home</a>
-
-            <a href="#services" data-i18n="navServices">Services</a>
-
-            <a href="#work" data-i18n="navProjects">Projects</a>
-
-            <a href="#about" data-i18n="navAbout">About</a>
-
-            <a href="#contact" data-i18n="navContact">Contact</a>
-
-        </nav>
-
-        <!-- Language Buttons -->
-        <div class="language-buttons">
-
-            <button id="englishBtn">English</button>
-
-            <button id="banglaBtn">বাংলা</button>
-
-        </div>
-
     </header>
-    <!-- Home Section -->
-    <section id="home">
 
-        <h1 data-i18n="welcome">
-            Welcome to My Website
-        </h1>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow" data-i18n="eyebrow">Designer &amp; Developer</p>
+                <h1 data-i18n="welcome">I create modern digital experiences.</h1>
+                <p class="hero-description" data-i18n="description">I design and build clean, responsive websites that work beautifully on every screen.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#work" data-i18n="viewWork">View my work</a>
+                    <a class="button button-secondary" href="#contact" data-i18n="contactMe">Contact me</a>
+                </div>
+            </div>
+            <div class="hero-card" aria-label="Technology skills">
+                <div class="code-window">
+                    <div class="window-bar"><i></i><i></i><i></i></div>
+                    <div class="code-lines">
+                        <span><b>&lt;div</b> class=<em>"ideas"</em><b>&gt;</b></span>
+                        <span>&nbsp;&nbsp;create(<em>"something great"</em>)</span>
+                        <span><b>&lt;/div&gt;</b></span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <p data-i18n="description">
-            I create modern and responsive websites.
-        </p>
+        <section id="services" class="section">
+            <div class="section-heading">
+                <p class="eyebrow" data-i18n="servicesEyebrow">What I do</p>
+                <h2 data-i18n="servicesTitle">Our Services</h2>
+                <p data-i18n="servicesDescription">I provide thoughtful design and reliable development for modern websites.</p>
+            </div>
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-icon">01</div>
+                    <h3 data-i18n="serviceOneTitle">Web Design</h3>
+                    <p data-i18n="serviceOneText">Clear, engaging interfaces shaped around your audience.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">02</div>
+                    <h3 data-i18n="serviceTwoTitle">Development</h3>
+                    <p data-i18n="serviceTwoText">Fast, accessible websites built with clean code.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">03</div>
+                    <h3 data-i18n="serviceThreeTitle">Responsive</h3>
+                    <p data-i18n="serviceThreeText">Polished experiences that fit phones, tablets and desktops.</p>
+                </article>
+            </div>
+        </section>
 
-    </section>
-    <!-- Services Section -->
-    <section id="services">
+        <section id="work" class="section section-alt">
+            <div class="section-heading">
+                <p class="eyebrow" data-i18n="projectsEyebrow">Selected work</p>
+                <h2 data-i18n="projectsTitle">My Projects</h2>
+                <p data-i18n="projectsDescription">A selection of practical projects built with HTML, CSS and JavaScript.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card project-one">
+                    <div class="project-preview"><span>01</span></div>
+                    <div class="project-info">
+                        <p data-i18n="projectTypeOne">Portfolio Website</p>
+                        <h3 data-i18n="projectOneTitle">Creative showcase</h3>
+                    </div>
+                </article>
+                <article class="project-card project-two">
+                    <div class="project-preview"><span>02</span></div>
+                    <div class="project-info">
+                        <p data-i18n="projectTypeTwo">Business Website</p>
+                        <h3 data-i18n="projectTwoTitle">Modern landing page</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-        <h2 data-i18n="servicesTitle">
-            Our Services
-        </h2>
+        <section id="about" class="section about-section">
+            <div class="about-number">S.</div>
+            <div class="about-copy">
+                <p class="eyebrow" data-i18n="aboutEyebrow">About me</p>
+                <h2 data-i18n="aboutTitle">About Me</h2>
+                <p data-i18n="aboutDescription">I am a web developer learning HTML, CSS and JavaScript. I enjoy turning ideas into simple, useful and attractive digital products.</p>
+            </div>
+        </section>
 
-        <p data-i18n="servicesDescription">
-            We provide professional website design services.
-        </p>
+        <section id="contact" class="contact-section">
+            <div>
+                <p class="eyebrow" data-i18n="contactEyebrow">Let's work together</p>
+                <h2 data-i18n="contactTitle">Have a project in mind?</h2>
+            </div>
+            <a class="button button-light" href="mailto:hello@example.com" data-i18n="contactDescription">Send me a message</a>
+        </section>
+    </main>
 
-    </section>
-    <!-- Projects Section -->
-    <section id="work">
+    <footer>
+        <p>&copy; <span id="year"></span> <span data-i18n="brand">My Portfolio</span></p>
+        <a href="#home" data-i18n="backTop">Back to top</a>
+    </footer>
 
-        <h2 data-i18n="projectsTitle">
-            My Projects
-        </h2>
-
-        <p data-i18n="projectsDescription">
-            Here are some of my recent projects.
-        </p>
-
-    </section>
-    <!-- About Section -->
-    <section id="about">
-
-        <h2 data-i18n="aboutTitle">
-            About Me
-        </h2>
-
-        <p data-i18n="aboutDescription">
-            I am learning HTML, CSS and JavaScript.
-        </p>
-
-    </section> 
-    <!-- Contact Section -->
-    <section id="contact">
-
-        <h2 data-i18n="contactTitle">
-            Contact Me
-        </h2>
-
-        <p data-i18n="contactDescription">
-            Feel free to contact me.
-        </p>
-
-    </section>
-    <!-- JavaScript File -->
     <script src="./script.js"></script>
-
 </body>
 </html>
